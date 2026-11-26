@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1024px;height:1024px;background:#f6f1e7;color:#191713;
+ font-family:Georgia,'Times New Roman',serif;overflow:hidden}
+.page{padding:10px 18px 6px}
+.rule{height:3px;background:#191713}
+.rule.thin{height:1px;margin-top:2px}
+/* masthead */
+.mast{text-align:center;padding:2px 0 6px}
+.mast .top{display:flex;justify-content:space-between;font-family:Arial,Helvetica,sans-serif;
+ font-size:10px;letter-spacing:2px;color:#555}
+.mast h1{font-size:46px;letter-spacing:1px;line-height:1.0;font-weight:900}
+.mast .date{font-size:20px;font-weight:700;letter-spacing:1px;margin-top:1px}
+.mast .sub{font-family:Arial,Helvetica,sans-serif;font-size:10px;letter-spacing:1.5px;color:#444;margin-top:1px}
+/* leads */
+.leads{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px}
+.lead{border:1.5px solid #191713;background:#fffdf6;display:flex;flex-direction:column}
+.lead .pic{height:36px;display:flex;align-items:center;justify-content:center;color:#fff}
+.lead .pic svg{width:30px;height:30px}
+.lead .body{padding:4px 7px 5px}
+.lead .kick{font-family:Arial,Helvetica,sans-serif;font-size:9px;font-weight:700;
+ letter-spacing:1.5px;color:#b3261e}
+.lead h2{font-size:15.5px;line-height:1.1;margin:2px 0 2px}
+.lead p{font-family:Arial,Helvetica,sans-serif;font-size:10.5px;line-height:1.28;color:#333}
+/* markets strip */
+.strip{margin-top:8px;background:#191713;color:#f6f1e7;font-family:Arial,Helvetica,sans-serif;
+ font-size:11.5px;letter-spacing:.4px;padding:4px 10px;display:flex;justify-content:space-between}
+.strip b{color:#ffd76a}
+.strip .dn{color:#ff9a8a}.strip .up{color:#8fd6a0}
+/* section head */
+.sechead{display:flex;justify-content:space-between;align-items:baseline;margin-top:7px;
+ border-bottom:2px solid #191713;padding-bottom:2px}
+.sechead h3{font-size:14px;letter-spacing:2px}
+.sechead span{font-family:Arial,Helvetica,sans-serif;font-size:10px;color:#555}
+/* story grid */
+.grid{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;margin-top:2px}
+.item{display:flex;gap:6px;padding:2px 0;border-bottom:1px solid #d8d0bd;align-items:flex-start}
+.item .n{font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:700;color:#b3261e;
+ padding-top:2px;min-width:18px}
+.item .t{font-size:12px;line-height:1.15;font-weight:700}
+.item .t .reg{font-family:Arial,Helvetica,sans-serif;font-size:8.5px;font-weight:700;
+ letter-spacing:.8px;color:#1d4e89}
+.item .d{font-family:Arial,Helvetica,sans-serif;font-size:10px;line-height:1.2;color:#444}
+.foot{margin-top:6px;text-align:center;font-family:Arial,Helvetica,sans-serif;
+ font-size:9.5px;color:#666;letter-spacing:.3px}
+</style></head><body><div class="page">
+<div class="rule"></div><div class="rule thin"></div>
+<div class="mast">
+  <div class="top"><span>VOL. 1 &mdash; No. 26</span><span>ONE DAY &middot; ONE PAGE</span><span>PRICE: ONE DAY</span></div>
+  <h1>THE WORLD IN ONE DAY</h1>
+  <div class="date">Thursday 26 November 2026</div>
+  <div class="sub">40 STORIES &middot; 10 REGIONS &middot; EVERY EVENT OF THIS ONE DAY, IN ONE PICTURE</div>
+</div>
+<div class="rule thin"></div><div class="rule"></div>
+
+<div class="leads">
+  <div class="lead"><div class="pic" style="background:#b3261e">
+    <svg viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="3"><path d="M8 32h24M12 32V20M20 32V12M28 32V24"/></svg></div>
+    <div class="body"><div class="kick">WASHINGTON &middot; TRADE</div>
+    <h2>US proposes tariffs on 14 partners</h2>
+    <p>India faces 25%, Japan 15%, China 20%. The EU rejects the premise; Brazil calls it unacceptable.</p></div></div>
+  <div class="lead"><div class="pic" style="background:#c2570b">
+    <svg viewBox="0 0 40 40" fill="#fff"><path d="M20 4c4 8 10 11 10 19a10 10 0 0 1-20 0c0-4 2-7 4-9 0 3 1 5 3 5 0-5 1-10 3-15z"/></svg></div>
+    <div class="body"><div class="kick">CAIRO &middot; DISASTER</div>
+    <h2>Fuel tanker fire kills at least 31</h2>
+    <p>A tanker overturns on the ring road and bursts into flames; 21 hurt, cars and bikes burned.</p></div></div>
+  <div class="lead"><div class="pic" style="background:#1d4e89">
+    <svg viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="3"><path d="M20 4l5 12-5 20-5-20z"/><path d="M6 20h8M26 20h8"/></svg></div>
+    <div class="body"><div class="kick">RIYADH &middot; CONFLICT</div>
+    <h2>Houthis hit Saudi ports and refinery</h2>
+    <p>Missiles and drones over Riyadh; Ras Tanura struck, a tower hit, 11 injured. Oil up over 2%.</p></div></div>
+  <div class="lead"><div class="pic" style="background:#2e6b34">
+    <svg viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="2.5"><ellipse cx="20" cy="15" rx="12" ry="9"/><path d="M20 24v12M14 36h12"/></svg></div>
+    <div class="body"><div class="kick">NEW YORK &middot; THANKSGIVING</div>
+    <h2>Macy&rsquo;s 100th parade postponed</h2>
+    <p>A storm moves the centenary parade to Saturday &mdash; the first time ever off Thanksgiving Day.</p></div></div>
+  <div class="lead"><div class="pic" style="background:#5b3a8c">
+    <svg viewBox="0 0 40 40" fill="#fff"><path d="M4 22l32-6-12 8 4 8-6 2-4-8-14 2z"/></svg></div>
+    <div class="body"><div class="kick">KYIV &middot; WAR</div>
+    <h2>Ukraine hits Russian airbase</h2>
+    <p>Five jets damaged at Savasleyka; Russia answers with ballistic missiles on a Kyiv shopping centre.</p></div></div>
+  <div class="lead"><div class="pic" style="background:#8a6d00">
+    <svg viewBox="0 0 40 40" fill="none" stroke="#fff" stroke-width="3"><circle cx="20" cy="20" r="5" fill="#fff" stroke="none"/><path d="M20 6a14 14 0 0 1 12 7l-8 4a6 6 0 0 0-8-3zM8 27a14 14 0 0 1 4-13l6 6a6 6 0 0 0-2 8zM32 27a14 14 0 0 1-12 7l-2-8a6 6 0 0 0 6-5z"/></svg></div>
+    <div class="body"><div class="kick">PYONGYANG &middot; NUCLEAR</div>
+    <h2>Kim orders wider nuclear deployment</h2>
+    <p>Tactical nukes to spread across domains; denying the North&rsquo;s status &ldquo;means war&rdquo;, Kim warns.</p></div></div>
+</div>
+
+<div class="strip"><span>MARKETS &mdash; <b>S&amp;P 500 &minus;0.25%</b></span><span class="dn">NASDAQ NEARS BEAR MARKET</span><span>BRENT <b>$91.19</b></span><span class="up">NIKKEI +1.55%</span><span class="up">TAIWAN +3%</span><span>GOLD STEADIES</span></div>
+
+<div class="sechead"><h3>THE REST OF THE DAY</h3><span>34 MORE STORIES &mdash; THURSDAY 26 NOVEMBER 2026</span></div>
+
+<div class="grid">
+<div>
+<div class="item"><span class="n">07</span><div><div class="t"><span class="reg">MARKETS &middot; US</span> AI sell-off nears bear market</div><div class="d">Nasdaq slides as Nvidia doubts grow; S&amp;P warns it may cut Nvidia&rsquo;s rating.</div></div></div>
+<div class="item"><span class="n">08</span><div><div class="t"><span class="reg">MIDDLE EAST &middot; IRAN</span> US tells citizens to leave Iran</div><div class="d">Washington warns hostilities could escalate fast as war fears grow.</div></div></div>
+<div class="item"><span class="n">09</span><div><div class="t"><span class="reg">SPACE &middot; CHINA</span> First Pakistani in orbit</div><div class="d">Muhammad Zeeshan Ali boards China&rsquo;s Tiangong station aboard Shenzhou-24.</div></div></div>
+<div class="item"><span class="n">10</span><div><div class="t"><span class="reg">JUSTICE &middot; ISRAEL</span> Judges urge dropping Netanyahu case</div><div class="d">Little chance of conviction in the bribery case, the court tells prosecutors.</div></div></div>
+<div class="item"><span class="n">11</span><div><div class="t"><span class="reg">CONFLICT &middot; GAZA</span> Gaza strike kills Hamas security chief</div><div class="d">Mohammed Abu al-Ouf dies with his wife and two daughters; ceasefire fragile.</div></div></div>
+<div class="item"><span class="n">12</span><div><div class="t"><span class="reg">TECH &middot; US</span> Huang returns as Nvidia chief</div><div class="d">Jensen Huang is back as CEO; lawmakers demand answers on Trump&rsquo;s role.</div></div></div>
+<div class="item"><span class="n">13</span><div><div class="t"><span class="reg">SPACE &middot; US</span> FCC clears 1m SpaceX satellites</div><div class="d">Approval for orbital data centres; scientists warn of crowded skies.</div></div></div>
+<div class="item"><span class="n">14</span><div><div class="t"><span class="reg">POLITICS &middot; CHINA</span> Shanghai party chief probed</div><div class="d">Chen Jining investigated for &ldquo;serious violations&rdquo;; a Politburo heavyweight falls.</div></div></div>
+<div class="item"><span class="n">15</span><div><div class="t"><span class="reg">WAR &middot; RUSSIA</span> Leak: ~490,000 Russian troops dead</div><div class="d">Leaked data put the toll near half a million; another count says over 700,000.</div></div></div>
+<div class="item"><span class="n">16</span><div><div class="t"><span class="reg">CLIMATE &middot; US</span> King tides flood California</div><div class="d">Record tides swamp roads and piers from Los Angeles to La Jolla.</div></div></div>
+<div class="item"><span class="n">17</span><div><div class="t"><span class="reg">POLITICS &middot; SPAIN</span> Spain votes Sunday, right favoured</div><div class="d">Polls put Feij&oacute;o&rsquo;s Popular Party first; it may need far-right Vox to govern.</div></div></div>
+<div class="item"><span class="n">18</span><div><div class="t"><span class="reg">EU &middot; BRUSSELS</span> EU leaders meet on &euro;2tn budget</div><div class="d">A special summit on the next long-term budget; Ukraine aid hangs in the balance.</div></div></div>
+<div class="item"><span class="n">19</span><div><div class="t"><span class="reg">ECONOMY &middot; KOREA</span> Bank of Korea lifts rate to 3.25%</div><div class="d">A 25-point rise, the highest in two years, as growth and inflation run hot.</div></div></div>
+<div class="item"><span class="n">20</span><div><div class="t"><span class="reg">ENERGY &middot; UK</span> UK energy bills to rise 26%</div><div class="d">Ofgem lifts the price cap from January; a typical bill jumps to &pound;2,166 a year.</div></div></div>
+<div class="item"><span class="n">21</span><div><div class="t"><span class="reg">JUSTICE &middot; US</span> Huawei guilty of trade-secret theft</div><div class="d">A New York jury convicts on 10 of 12 counts; acquitted of racketeering.</div></div></div>
+<div class="item"><span class="n">22</span><div><div class="t"><span class="reg">CONFLICT &middot; SUDAN</span> Sudan drone strikes kill 15</div><div class="d">Strikes hit Ed Damazin and El Roseires in Blue Nile state; dozens hurt.</div></div></div>
+<div class="item"><span class="n">23</span><div><div class="t"><span class="reg">SOCIETY &middot; HONG KONG</span> A year since the fire that killed 168</div><div class="d">Hong Kong remembers the Wang Fuk Court victims; families still await answers.</div></div></div>
+</div>
+<div>
+<div class="item"><span class="n">24</span><div><div class="t"><span class="reg">SCIENCE &middot; SPACE</span> Crater seen on asteroid Dimorphos</div><div class="d">ESA&rsquo;s Hera shows a stadium-sized crater from NASA&rsquo;s 2022 DART impact.</div></div></div>
+<div class="item"><span class="n">25</span><div><div class="t"><span class="reg">DISASTER &middot; INDONESIA</span> Gold-mine flood kills at least 13</div><div class="d">Heavy rain floods an illegal mine on Java; about 13 more are missing.</div></div></div>
+<div class="item"><span class="n">26</span><div><div class="t"><span class="reg">PACIFIC &middot; SOLOMONS</span> Australia&ndash;Solomons security treaty</div><div class="d">No foreign military base on the islands; Canberra becomes primary partner.</div></div></div>
+<div class="item"><span class="n">27</span><div><div class="t"><span class="reg">LATIN AMERICA &middot; COLOMBIA</span> 76 hostages freed in Cartagena</div><div class="d">Police storm a supermarket after a 17-hour siege; one gunman killed, four held.</div></div></div>
+<div class="item"><span class="n">28</span><div><div class="t"><span class="reg">MIGRATION &middot; UK</span> UK sends refugees to Eswatini</div><div class="d">First known permanent forced resettlement abroad; terms not made public.</div></div></div>
+<div class="item"><span class="n">29</span><div><div class="t"><span class="reg">LABOUR &middot; BANGLADESH</span> Garment wage protests shut 140 factories</div><div class="d">Minimum wage rises to 17,000 taka; unions wanted 18,000 and took to the streets.</div></div></div>
+<div class="item"><span class="n">30</span><div><div class="t"><span class="reg">ENERGY &middot; RUSSIA</span> Deal struck for Lukoil&rsquo;s overseas assets</div><div class="d">A US-backed consortium buys the sanctioned oil giant&rsquo;s international portfolio.</div></div></div>
+<div class="item"><span class="n">31</span><div><div class="t"><span class="reg">MARKETS &middot; ASIA</span> Asian shares rebound on tariff detail</div><div class="d">Taiwan up about 3%, Kospi leads; chips rally as the fine print looks kinder.</div></div></div>
+<div class="item"><span class="n">32</span><div><div class="t"><span class="reg">MIGRATION &middot; SPAIN</span> 1,990 migrants reach Canaries in a day</div><div class="d">Fifteen boats arrive from Senegal and Gambia; reception services strained.</div></div></div>
+<div class="item"><span class="n">33</span><div><div class="t"><span class="reg">HEALTH &middot; GENEVA</span> UN warns aid cuts may raise HIV cases</div><div class="d">UNAIDS: new infections may rise for the first time in years as funding falls.</div></div></div>
+<div class="item"><span class="n">34</span><div><div class="t"><span class="reg">SPORT &middot; GENEVA</span> Chess title match level at 1&ndash;1</div><div class="d">Gukesh and Sindarov drew Games 1 and 2; Game 3 is played today in Geneva.</div></div></div>
+<div class="item"><span class="n">35</span><div><div class="t"><span class="reg">MEMORY &middot; INDIA</span> India marks 18 years since 26/11</div><div class="d">Tributes in Mumbai for the 166 killed in the 2008 attacks; zero tolerance vowed.</div></div></div>
+<div class="item"><span class="n">36</span><div><div class="t"><span class="reg">ENERGY &middot; PUERTO RICO</span> Court cancels Luma power contract</div><div class="d">The island&rsquo;s top court rules 5&ndash;4 to scrap the deal; a year to decide what&rsquo;s next.</div></div></div>
+<div class="item"><span class="n">37</span><div><div class="t"><span class="reg">SECURITY &middot; POLAND</span> Poland to create Ukraine no-fly zone</div><div class="d">A buffer near the border after repeated airspace incursions blamed on Russia.</div></div></div>
+<div class="item"><span class="n">38</span><div><div class="t"><span class="reg">CRIME &middot; NIGERIA</span> Nigeria seizes $227m meth lab</div><div class="d">Five Mexicans arrested after an industrial-scale laboratory is uncovered in Enugu.</div></div></div>
+<div class="item"><span class="n">39</span><div><div class="t"><span class="reg">SPORT &middot; EUROPE</span> Liverpool win 3&ndash;0 at Club Brugge</div><div class="d">Isak and Wirtz score in the Champions League; Lille stun Bayern 2&ndash;1.</div></div></div>
+<div class="item"><span class="n">40</span><div><div class="t"><span class="reg">CULTURE &middot; WORLD</span> Miss Universe: Jennifer Barreto wins</div><div class="d">Puerto Rico&rsquo;s Barreto takes the 2026 crown in San Juan; the first married winner.</div></div></div>
+</div>
+</div>
+
+<div class="foot">ALL 40 EVENTS HAPPENED, OR WERE FIRST REPORTED, ON THURSDAY 26 NOVEMBER 2026 &middot; SOURCES: BBC &middot; THE GUARDIAN &middot; AL JAZEERA &middot; CNBC &middot; REUTERS</div>
+</div></body></html>
